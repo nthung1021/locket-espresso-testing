@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="transparent">#00000000</color>
+    <color name="black">#FF000000</color>
+    <color name="dark_slate">#FF201F1F</color>
+    <color name="medium_slate">#FFD8D0D0</color>
+    <color name="very_light_gray">#FFCACFD0</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="white_50">#88FFFFFF</color>
+    <color name="red">#FFFF0000</color>
+    <color name="tomato">#FFFF7253</color>
+    <color name="gold">#FFE3B008</color>
+    <color name="gold_50">#88E3B008</color>
+    <color name="slate">#FF383838</color>
+
+    <!-- Light Theme Colors -->
+    <color name="light_status_bar_color">#FFFFFF</color> <!-- Màu thanh trạng thái sáng -->
+    <color name="light_primary">#6200EE</color> <!-- Màu chính cho nền sáng -->
+    <color name="light_primary_variant">#3700B3</color> <!-- Màu phụ cho nền sáng -->
+    <color name="light_window_background">#FFFFFF</color> <!-- Màu nền ứng dụng sáng -->
+    <color name="light_text_color">#000000</color> <!-- Màu văn bản sáng -->
+
+
+    <!-- Dark Theme Colors -->
+    <color name="dark_status_bar_color">#121212</color> <!-- Màu thanh trạng thái tối -->
+    <color name="dark_primary">#BB86FC</color> <!-- Màu chính cho nền tối -->
+    <color name="dark_primary_variant">#3700B3</color> <!-- Màu phụ cho nền tối -->
+    <color name="dark_window_background">#121212</color> <!-- Màu nền ứng dụng tối -->
+    <color name="dark_text_color">#FFFFFF</color> <!-- Màu văn bản tối -->
+
+</resources>
